@@ -1,0 +1,9 @@
+{
+  "name": "ごみ収集ポータル",
+  "short_name": "ごみポータル",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f8f5",
+  "theme_color": "#15923a",
+  "icons": []
+}
